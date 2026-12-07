@@ -275,17 +275,17 @@
           <p>My consultations are spread over four locations, so you know right away where to go and when.</p>
         </div>
         <div class="table-scroll">
-          <table id="consultatieschema" class="week-table">
+          <table id="consultatieschema" class="week-table" role="table">
             <caption class="visually-hidden">Weekly schedule of consultations per location</caption>
-            <thead>
-              <tr><th scope="col">Day</th><th scope="col">Morning</th><th scope="col">Afternoon</th><th scope="col">Evening</th></tr>
+            <thead role="rowgroup">
+              <tr role="row"><th role="columnheader" scope="col">Day</th><th role="columnheader" scope="col">Morning</th><th role="columnheader" scope="col">Afternoon</th><th role="columnheader" scope="col">Evening</th></tr>
             </thead>
-            <tbody>
-              <tr><th scope="row">Monday</th><td>Schilde</td><td>Doktershuis - Antwerp</td><td class="none">-</td></tr>
-              <tr><th scope="row">Tuesday</th><td>AZ Monica - Deurne</td><td>Gynaecologisch Centrum - Antwerp</td><td>Gynaecologisch Centrum - Antwerp</td></tr>
-              <tr><th scope="row">Wednesday</th><td>Gynaecologisch Centrum - Antwerp</td><td>AZ Monica - Deurne</td><td class="none">-</td></tr>
-              <tr><th scope="row">Thursday</th><td class="none" colspan="3">Day off</td></tr>
-              <tr><th scope="row">Friday</th><td class="none">-</td><td>AZ Monica - Deurne</td><td class="none">-</td></tr>
+            <tbody role="rowgroup">
+              <tr role="row"><th role="rowheader" scope="row">Monday</th><td role="cell"><span class="slot-label" aria-hidden="true">Morning</span>Gynaecologisch Centrum - Schilde</td><td role="cell"><span class="slot-label" aria-hidden="true">Afternoon</span>Doktershuis - Antwerp</td><td role="cell" class="none empty-slot">-</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Tuesday</th><td role="cell"><span class="slot-label" aria-hidden="true">Morning</span>AZ Monica - Deurne</td><td role="cell"><span class="slot-label" aria-hidden="true">Afternoon</span>Gynaecologisch Centrum - Antwerp</td><td role="cell"><span class="slot-label" aria-hidden="true">Evening</span>Gynaecologisch Centrum - Antwerp</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Wednesday</th><td role="cell"><span class="slot-label" aria-hidden="true">Morning</span>Gynaecologisch Centrum - Antwerp</td><td role="cell"><span class="slot-label" aria-hidden="true">Afternoon</span>AZ Monica - Deurne</td><td role="cell" class="none empty-slot">-</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Thursday</th><td role="cell" class="none" colspan="3">Day off</td></tr>
+              <tr role="row"><th role="rowheader" scope="row">Friday</th><td role="cell" class="none empty-slot">-</td><td role="cell"><span class="slot-label" aria-hidden="true">Afternoon</span>AZ Monica - Deurne</td><td role="cell" class="none empty-slot">-</td></tr>
             </tbody>
           </table>
         </div>
