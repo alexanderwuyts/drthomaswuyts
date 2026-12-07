@@ -1,16 +1,18 @@
 # Dr. Thomas Wuyts
 
-A plain static website in Dutch. Edit the HTML, CSS and JavaScript files directly. There is no build step, package manager or dependency installation.
+A plain static website in Dutch, English and French. Edit the HTML, CSS and JavaScript files directly. Hosting needs no build step, package manager or dependency installation.
 
 ## Edit and preview
 
 - `index.html`: home page.
 - `over-thomas.html`: biography and education.
 - `gynaecologie.html`, `zwangerschap.html`, `chirurgie.html`: expertise pages.
-- `locaties.html`: practice addresses and appointment links.
+- `locaties.html`: practice addresses, weekly schedule and direct online booking links.
+- `faq.html`: frequently asked questions.
 - `privacy.html`: privacy information.
 - `assets/style.css`: shared styling and responsive layout.
-- `assets/main.js`: mobile menu.
+- `assets/main.js`: mobile menu and the map selection.
+- `en/`, `fr/`: directly editable English and French versions of the pages.
 - `assets/`: optimized photographs, favicon and social sharing image.
 - `assets/locations-map.svg`: local geographic overview map; no remote map tiles or API key. Selection and route links are handled in `assets/main.js`.
 - `robots.txt`, `sitemap.xml`: search-engine crawling and page discovery.
@@ -18,7 +20,15 @@ A plain static website in Dutch. Edit the HTML, CSS and JavaScript files directl
 
 Double-click `index.html` to preview it locally. Relative page links and asset paths also work when opening the files directly. After editing a file, save and refresh the browser.
 
-Navigation and footer markup are included in each HTML page. If you change a shared link or label, make the same edit in all seven main pages.
+Navigation and footer markup are included in each HTML page. If you change a shared link or label, make the same edit in the affected pages in all three languages.
+
+## Languages
+
+Edit the Dutch pages at the root and their counterparts in `en/` and `fr/` directly. Keep appointment details and FAQ answers aligned across all three versions.
+
+The NL / EN / FR links in the header open the equivalent page in the selected language. Each version has its own URL, and hreflang links connect the versions.
+
+The map image (`assets/locations-map.svg`) contains Dutch place names; they are not translated.
 
 ## GitHub Pages review preview
 
@@ -40,15 +50,15 @@ Relative links and asset paths work on the GitHub project subpath and when openi
 
 ## Other static hosting
 
-Upload the root `.html` files, `assets/`, `robots.txt` and `sitemap.xml` to your chosen host. No build command is needed. If the host asks for a publish directory, choose the repository root (`.`). Original JPEGs, README, LICENSE and `tmp/` are not needed to run the website.
+Upload the root `.html` files, `en/`, `fr/`, `assets/`, `robots.txt` and `sitemap.xml` to your chosen host. No build command is needed. If the host asks for a publish directory, choose the repository root (`.`). Original JPEGs, README, LICENSE and `tmp/` are not needed to run the website.
 
 ## Before public launch
 
-1. Have Thomas approve the copy, credentials, locations and expertise descriptions.
-2. Verify the four practice addresses and official booking links in `locaties.html`. If these change, also update the Person workLocation addresses in the JSON-LD of all seven main pages.
-3. When moving to a custom domain, replace every `https://alexanderwuyts.github.io/drthomaswuyts` occurrence in the HTML files and `sitemap.xml` with the final public origin. This updates canonical links, social sharing images and JSON-LD URLs together.
+1. Have Thomas approve the copy, credentials, locations and expertise descriptions, the medical FAQ, and the English and French translations (ideally read by a native speaker).
+2. Verify the four practice addresses and official booking links in `locaties.html`. If these change, also update the Person workLocation addresses in the JSON-LD of all main pages.
+3. When moving to a custom domain, replace every `https://alexanderwuyts.github.io/drthomaswuyts` occurrence in all language versions and in `sitemap.xml`. This updates canonical links, hreflang links, social sharing images, JSON-LD URLs and the sitemap in all languages.
 4. Finalize the privacy page with the actual hosting and contact details.
-5. Replace `noindex,follow` with `index,follow,max-image-preview:large` in the six main content pages when ready for indexing. Keep `privacy.html` and `404.html` as noindex if desired.
+5. Replace `noindex,follow` with `index,follow,max-image-preview:large` in the content pages in all three languages when ready for indexing. Keep `privacy.html` and `404.html` as noindex if desired.
 6. Keep `Allow: /` in `robots.txt` and add a `Sitemap:` line containing the final absolute sitemap URL. On GitHub Pages, the effective robots.txt must be served from the host root, not a project subpath.
 7. Check the live links and submit the sitemap in Google Search Console after verifying ownership.
 

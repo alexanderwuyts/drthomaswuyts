@@ -1,21 +1,150 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/"/>
 </url>
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/over-thomas.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/over-thomas.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/over-thomas.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/over-thomas.html"/>
 </url>
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/gynaecologie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/gynaecologie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/gynaecologie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/gynaecologie.html"/>
 </url>
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/zwangerschap.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/zwangerschap.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/zwangerschap.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/zwangerschap.html"/>
 </url>
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/chirurgie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/chirurgie.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/chirurgie.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/chirurgie.html"/>
 </url>
 <url>
 <loc>https://alexanderwuyts.github.io/drthomaswuyts/locaties.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/locaties.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/locaties.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/locaties.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/locaties.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/faq.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/faq.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/faq.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/en/faq.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/faq.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/faq.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
+</url>
+<url>
+<loc>https://alexanderwuyts.github.io/drthomaswuyts/fr/faq.html</loc>
+<xhtml:link rel="alternate" hreflang="nl-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://alexanderwuyts.github.io/drthomaswuyts/en/faq.html"/>
+<xhtml:link rel="alternate" hreflang="fr-BE" href="https://alexanderwuyts.github.io/drthomaswuyts/fr/faq.html"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://alexanderwuyts.github.io/drthomaswuyts/faq.html"/>
 </url>
 </urlset>

@@ -621,6 +621,13 @@ footer {
   margin-top:24px;
   align-self:flex-start
 }
+.location p.booking-phone {
+  margin:24px 0 0
+}
+.booking-phone strong {
+  color:var(--ink);
+  font-size:1.1rem
+}
 .address-link {
   text-decoration:underline;
   text-decoration-color:#8a9e96;
@@ -1349,5 +1356,274 @@ address {
   }
   .map-caption {
     font-size:.75rem
+  }
+}
+
+/* Schedule, week overview and FAQ */
+.visually-hidden {
+  position:absolute;
+  width:1px;
+  height:1px;
+  margin:-1px;
+  padding:0;
+  overflow:hidden;
+  clip:rect(0 0 0 0);
+  white-space:nowrap;
+  border:0
+}
+.location p.schedule {
+  color:var(--ink);
+  margin:0 0 18px
+}
+.location p.booking-note {
+  margin:14px 0 0;
+  font-size:.88rem
+}
+.week {
+  padding-bottom:80px
+}
+.table-scroll {
+  overflow-x:auto
+}
+.week-table {
+  width:100%;
+  min-width:600px;
+  border-collapse:collapse;
+  font-size:.95rem
+}
+.week-table th,.week-table td {
+  padding:16px 18px;
+  text-align:left;
+  vertical-align:top;
+  border-bottom:1px solid var(--line)
+}
+.week-table thead th {
+  font-size:.72rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-weight:600;
+  color:var(--petrol);
+  border-bottom-color:var(--sand)
+}
+.week-table tbody th {
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:1.15rem;
+  white-space:nowrap
+}
+.week-table td {
+  color:var(--muted)
+}
+.week-table td.none {
+  color:#9aa6a3
+}
+.week .map-caption {
+  margin-top:22px
+}
+.faq {
+  padding-bottom:80px
+}
+.faq > * {
+  max-width:860px
+}
+.faq-group {
+  margin-bottom:64px
+}
+.faq-group h2 {
+  font-size:clamp(1.9rem,3vw,2.6rem);
+  line-height:1.2;
+  margin:0 0 24px
+}
+.faq-group .eyebrow {
+  margin-bottom:14px
+}
+.faq details {
+  border-bottom:1px solid var(--line)
+}
+.faq details:first-of-type {
+  border-top:1px solid var(--line)
+}
+.faq summary {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:24px;
+  padding:20px 0;
+  cursor:pointer;
+  list-style:none;
+  font-family:var(--serif);
+  font-size:1.2rem;
+  line-height:1.4
+}
+.faq summary::-webkit-details-marker {
+  display:none
+}
+.faq summary::after {
+  content:"+";
+  flex:none;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:1.5rem;
+  line-height:1.2;
+  color:var(--petrol)
+}
+.faq details[open] summary::after {
+  content:"\2212"
+}
+.faq summary:hover {
+  color:var(--petrol)
+}
+.faq summary:focus-visible {
+  outline:2px solid var(--petrol);
+  outline-offset:4px
+}
+.faq-answer {
+  padding:0 40px 8px 0;
+  color:var(--muted)
+}
+.faq-answer a {
+  color:var(--ink);
+  text-decoration:underline;
+  text-decoration-color:#8a9e96;
+  text-underline-offset:4px
+}
+.faq-answer a:hover {
+  color:var(--petrol)
+}
+.faq-note {
+  font-size:.88rem;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  padding-top:24px
+}
+@media(max-width:760px) {
+  .faq summary {
+    font-size:1.08rem
+  }
+  .faq-answer {
+    padding-right:0
+  }
+  .week-table th,.week-table td {
+    padding:14px 12px
+  }
+}
+
+/* Language switcher */
+.lang-switch {
+  display:flex;
+  align-items:center;
+  gap:2px;
+  flex-shrink:0;
+  font-size:.74rem;
+  letter-spacing:.08em
+}
+.lang-switch a {
+  padding:6px 8px;
+  color:var(--muted);
+  border:1px solid transparent;
+  line-height:1.2
+}
+.lang-switch a:hover {
+  color:var(--petrol)
+}
+.lang-switch a[aria-current] {
+  color:var(--ink);
+  font-weight:700;
+  border-color:var(--sand)
+}
+.lang-switch a:focus-visible {
+  outline:2px solid var(--petrol);
+  outline-offset:2px
+}
+@media(max-width:980px) {
+  .header-inner {
+    justify-content:flex-start;
+    gap:12px
+  }
+  .brand {
+    order:1
+  }
+  .lang-switch {
+    order:2;
+    margin-left:auto;
+    font-size:.7rem
+  }
+  .lang-switch a {
+    padding:5px 6px
+  }
+  .menu-toggle {
+    order:3
+  }
+}
+/* "Good to know" block and lists inside FAQ answers */
+.notice {
+  margin-top:34px;
+  padding:26px 30px;
+  background:var(--cream)
+}
+.notice .eyebrow {
+  margin-bottom:12px
+}
+.notice ul {
+  margin:0;
+  padding-left:1.2em;
+  color:var(--muted)
+}
+.notice li {
+  margin-bottom:6px
+}
+.notice li:last-child {
+  margin-bottom:0
+}
+.faq-answer ul {
+  margin:0 0 1.4rem;
+  padding-left:1.2em
+}
+.faq-answer li {
+  margin-bottom:6px
+}
+@media(max-width:480px) {
+  .header-inner {
+    padding-inline:14px;
+    gap:6px
+  }
+  .brand {
+    gap:8px;
+    min-width:0
+  }
+  .brand-text small {
+    display:none
+  }
+  .monogram {
+    font-size:2.4rem
+  }
+  .lang-switch a {
+    padding:5px 5px
+  }
+  .menu-toggle {
+    padding:7px 10px;
+    gap:8px;
+    font-size:.8rem
+  }
+}
+.header nav a {
+  white-space:nowrap
+}
+@media(min-width:981px) and (max-width:1279px) {
+  .header-inner {
+    padding-inline:20px;
+    gap:12px
+  }
+  .header nav {
+    gap:12px;
+    font-size:.74rem
+  }
+  .nav-appointment {
+    padding:11px 14px
+  }
+  .brand-text small {
+    display:none
+  }
+  .lang-switch a {
+    padding:5px 5px
   }
 }

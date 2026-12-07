@@ -16,11 +16,15 @@ if (toggle && navigation) {
 // The overview map is entirely local. Only the route link opens Google Maps.
 const practiceMap = document.querySelector('.practice-map');
 if (practiceMap) {
+  const lang = (document.documentElement.lang || 'nl').slice(0, 2);
+  const city = { nl: 'Antwerpen', en: 'Antwerp', fr: 'Anvers' }[lang] || 'Antwerpen';
+  const routeLabel = { nl: 'Plan je route naar ', en: 'Plan your route to ', fr: 'Planifiez votre itinéraire vers ' }[lang] || 'Plan je route naar ';
+  // Display names are translated; the street/postcode used for Google Maps stays Dutch.
   const locations = {
-    'doktershuis': { name: 'Doktershuis - Antwerpen', street: 'Mechelsesteenweg 199', city: '2018 Antwerpen' },
-    'centrum-antwerpen': { name: 'Gynaecologisch Centrum - Antwerpen', street: 'Belgiëlei 158', city: '2018 Antwerpen' },
-    'schilde': { name: 'Gynaecologisch Centrum - Schilde', street: 'Heidedreef 59', city: '2970 Schilde' },
-    'monica': { name: 'AZ Monica - Deurne', street: 'Florent Pauwelslei 1', city: '2100 Antwerpen' }
+    'doktershuis': { name: 'Doktershuis - ' + city, street: 'Mechelsesteenweg 199', postcode: '2018', town: 'Antwerpen' },
+    'centrum-antwerpen': { name: 'Gynaecologisch Centrum - ' + city, street: 'Belgiëlei 158', postcode: '2018', town: 'Antwerpen' },
+    'schilde': { name: 'Gynaecologisch Centrum - Schilde', street: 'Heidedreef 59', postcode: '2970', town: 'Schilde' },
+    'monica': { name: 'AZ Monica - Deurne', street: 'Florent Pauwelslei 1', postcode: '2100', town: 'Antwerpen' }
   };
   const controls = practiceMap.querySelectorAll('[data-map-location]');
   const name = practiceMap.querySelector('#map-name');
@@ -35,9 +39,10 @@ if (practiceMap) {
       control.setAttribute('aria-pressed', String(selected));
     });
     name.textContent = location.name;
-    address.replaceChildren(document.createTextNode(location.street), document.createElement('br'), document.createTextNode(location.city));
-    route.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(location.street + ', ' + location.city);
-    route.setAttribute('aria-label', 'Plan je route naar ' + location.name);
+    const shownTown = location.town === 'Antwerpen' ? city : location.town;
+    address.replaceChildren(document.createTextNode(location.street), document.createElement('br'), document.createTextNode(location.postcode + ' ' + shownTown));
+    route.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(location.street + ', ' + location.postcode + ' ' + location.town);
+    route.setAttribute('aria-label', routeLabel + location.name);
   }
   controls.forEach(control => control.addEventListener('click', () => selectLocation(control.dataset.mapLocation)));
 }
