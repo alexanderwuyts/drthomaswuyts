@@ -447,6 +447,22 @@ footer {
   align-items:start;
   padding-bottom:50px
 }
+.footer-identity {
+  min-width:0
+}
+.footer-contact {
+  display:grid;
+  justify-items:start;
+  gap:4px;
+  margin-top:16px;
+  font-size:.875rem;
+  overflow-wrap:anywhere
+}
+.footer-contact a {
+  text-decoration:underline;
+  text-underline-offset:.2em;
+  padding-block:4px
+}
 .footer-top>p {
   font-family:var(--serif);
   font-size:1.4rem;
@@ -1467,6 +1483,38 @@ address {
 }
 .week .map-caption {
   margin-top:22px
+}
+.practice-contacts {
+  padding-bottom:clamp(48px,7vw,80px)
+}
+.practice-contacts h2 {
+  font-size:clamp(1.9rem,3vw,2.7rem);
+  margin-bottom:24px
+}
+.practice-contacts dl {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(24px,4vw,56px);
+  border-top:1px solid #d9ddd5;
+  margin:0 0 18px
+}
+.practice-contacts dl > div {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:4px 16px;
+  padding:12px 0;
+  border-bottom:1px solid #d9ddd5
+}
+.practice-contacts dd {
+  margin:0;
+  font-weight:600;
+  white-space:nowrap
+}
+@media(max-width:760px) {
+  .practice-contacts dl {
+    grid-template-columns:1fr
+  }
 }
 .faq {
   padding-bottom:80px
